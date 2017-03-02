@@ -1,2 +1,2 @@
-# [[1. Requirements|Requirements]]
-# [[2. Setup|Setup]]
+# [[1. Requirements|1.-Hardware]]
+# [[2. Setup|2.-Setup]]
